@@ -44,7 +44,7 @@ const routes: RouteRecordRaw[] = [
 ]
 
 const router = createRouter({
-  history: createWebHistory('/cookbook/'),
+  history: createWebHistory(),
   routes
 })
 
